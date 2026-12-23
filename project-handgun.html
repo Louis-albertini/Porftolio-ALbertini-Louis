@@ -4,32 +4,49 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Handgun — Louis Albertini</title>
+  <meta name="description" content="Handgun modeled as a personal hard-surface 3D modeling project.">
+  <link rel="canonical" href="https://louis-albertini.fr/project-handgun.html">
+  <meta name="theme-color" content="#101014">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Louis Albertini">
+  <meta property="og:title" content="Handgun — Louis Albertini">
+  <meta property="og:description" content="Handgun modeled as a personal hard-surface 3D modeling project.">
+  <meta property="og:url" content="https://louis-albertini.fr/project-handgun.html">
+  <meta property="og:image" content="https://louis-albertini.fr/images/share/handgun.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script src="i18n.js"></script>
+  <script src="views.js" defer></script>
 </head>
 <body>
   <svg class="sprite" aria-hidden="true" focusable="false">
     <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
     <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
   </svg>
-  <a class="skip" href="#main">Skip to content</a>
+  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
 
   <header class="site-header">
     <div class="container bar">
       <a class="brand" href="index.html">Louis Albertini</a>
-      <nav aria-label="Main">
-        <a href="projects.html" aria-current="page">Projects</a>
-        <a href="experience.html"><span class="long">Professional </span>Experience</a>
-        <a href="contact.html">Contact<span class="long"> and CV</span></a>
+      <nav aria-label="Main" data-i18n-label="nav.label">
+        <a href="projects.html" aria-current="page" data-i18n="nav.projects">Projects</a>
+        <a href="experience.html" data-i18n="nav.experience"><span class="long">Professional </span>Experience</a>
+        <a href="contact.html" data-i18n="nav.contact">Contact<span class="long"> and CV</span></a>
       </nav>
     </div>
   </header>
 
   <main id="main">
     <div class="container project-head">
-      <a class="link back" href="projects.html"><svg class="ico"><use href="#i-arrow-left"/></svg> All my projects</a>
+      <a class="link back" href="projects.html"><svg class="ico"><use href="#i-arrow-left"/></svg> <span data-i18n="back.projects">All my projects</span></a>
 
       <p class="eyebrow">Props</p>
       <h1 class="h-display">Handgun</h1>
@@ -40,7 +57,7 @@
         <div><dt>Date</dt><dd>May 2025</dd></div>
       </dl>
 
-      <p class="desc">This handgun was a personal project of mine. I wanted to push my hard-surface modeling skills further, as I was still at a very early stage of my artistic journey.</p>
+      <p class="desc" data-i18n="desc.handgun">This handgun was a personal project of mine. I wanted to push my hard-surface modeling skills further, as I was still at a very early stage of my artistic journey.</p>
 
       <div class="gallery">
         <img src="images/handgun-01.webp" alt="Handgun — render 01" width="2048" height="1534" style="max-width:2048px">
@@ -48,13 +65,13 @@
         <img src="images/handgun-03.webp" alt="Handgun — render 03" width="1890" height="1417" style="max-width:1890px" loading="lazy">
       </div>
 
-      <nav class="pager" aria-label="Project navigation">
+      <nav class="pager" aria-label="Project navigation" data-i18n-label="pager.label">
         <a class="prev" href="project-goblin-texture.html">
-          <span class="dir"><svg class="ico"><use href="#i-arrow-left"/></svg> Previous project</span>
+          <span class="dir"><svg class="ico"><use href="#i-arrow-left"/></svg> <span data-i18n="pager.prev">Previous project</span></span>
           <span class="ttl">Goblin Texture</span>
         </a>
         <a class="next" href="project-nordic-sword.html">
-          <span class="dir">Next project <svg class="ico"><use href="#i-arrow"/></svg></span>
+          <span class="dir"><span data-i18n="pager.next">Next project</span> <svg class="ico"><use href="#i-arrow"/></svg></span>
           <span class="ttl">Handpainted Nordic Sword</span>
         </a>
       </nav>
@@ -63,8 +80,8 @@
 
   <footer class="site-footer">
     <div class="container foot">
-      <p>© 2026 Louis Albertini. The intellectual properties of the games shown belong to their studios.</p>
-      <a class="link" href="contact.html">My CV &amp; Contact</a>
+      <p data-i18n="footer.legal">© 2026 Louis Albertini. The intellectual properties of the games shown belong to their studios.</p>
+      <a class="link" href="contact.html" data-i18n="footer.contact">My CV &amp; Contact</a>
     </div>
   </footer>
 </body>

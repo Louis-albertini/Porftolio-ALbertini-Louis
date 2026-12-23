@@ -3,25 +3,42 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Professional Experience — Louis Albertini</title>
+  <title data-i18n="title.experience">Professional Experience — Louis Albertini</title>
+  <meta name="description" content="Professional experience of Louis Albertini, 3D Environment Artist: studio projects, role and contribution.">
+  <link rel="canonical" href="https://louis-albertini.fr/experience.html">
+  <meta name="theme-color" content="#101014">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Louis Albertini">
+  <meta property="og:title" content="Professional Experience — Louis Albertini">
+  <meta property="og:description" content="Professional experience of Louis Albertini, 3D Environment Artist: studio projects, role and contribution.">
+  <meta property="og:url" content="https://louis-albertini.fr/experience.html">
+  <meta property="og:image" content="https://louis-albertini.fr/images/share/experience.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script src="i18n.js"></script>
+  <script src="views.js" defer></script>
 </head>
 <body>
   <svg class="sprite" aria-hidden="true" focusable="false">
     <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
   </svg>
-  <a class="skip" href="#main">Skip to content</a>
+  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
 
   <header class="site-header">
     <div class="container bar">
       <a class="brand" href="index.html">Louis Albertini</a>
-      <nav aria-label="Main">
-        <a href="projects.html">Projects</a>
-        <a href="experience.html" aria-current="page"><span class="long">Professional </span>Experience</a>
-        <a href="contact.html">Contact<span class="long"> and CV</span></a>
+      <nav aria-label="Main" data-i18n-label="nav.label">
+        <a href="projects.html" data-i18n="nav.projects">Projects</a>
+        <a href="experience.html" aria-current="page" data-i18n="nav.experience"><span class="long">Professional </span>Experience</a>
+        <a href="contact.html" data-i18n="nav.contact">Contact<span class="long"> and CV</span></a>
       </nav>
     </div>
   </header>
@@ -29,9 +46,9 @@
   <main id="main">
     <div class="container">
       <div class="page-head">
-        <p class="eyebrow">Experience</p>
-        <h1 class="h-display">Professional Experience</h1>
-        <p class="lead">The projects I have worked on in studios: my role, my contribution and what I delivered.</p>
+        <p class="eyebrow" data-i18n="xp.eyebrow">Experience</p>
+        <h1 class="h-display" data-i18n="xp.title">Professional Experience</h1>
+        <p class="lead" data-i18n="xp.lead">The projects I have worked on in studios: my role, my contribution and what I delivered.</p>
       </div>
 
       <div class="xp-entries">
@@ -41,8 +58,8 @@
             <p class="period">June 2026 – August 2026</p>
             <h2><a href="experience-project.html">Paper Strike</a></h2>
             <p class="studio">Paper Strike · Environment Artist</p>
-            <p class="body">[Description of your contribution: three to four lines on your role, what you built and what you delivered on the project.]</p>
-            <a class="link" href="experience-project.html">View project <svg class="ico"><use href="#i-arrow"/></svg></a>
+            <p class="body" data-i18n="xp.paper-strike.short">During my internship, I was the main Environment Artist on the game. I completely remodeled and retextured the initial map, which was only a rough blockout, and created all the textures and models with the help of the concept artist, François-Xavier.</p>
+            <a class="link" href="experience-project.html"><span data-i18n="xp.view">View project</span> <svg class="ico"><use href="#i-arrow"/></svg></a>
           </div>
         </article>
       </div>
@@ -51,8 +68,8 @@
 
   <footer class="site-footer">
     <div class="container foot">
-      <p>© 2026 Louis Albertini. The intellectual properties of the games shown belong to their studios.</p>
-      <a class="link" href="contact.html">My CV &amp; Contact</a>
+      <p data-i18n="footer.legal">© 2026 Louis Albertini. The intellectual properties of the games shown belong to their studios.</p>
+      <a class="link" href="contact.html" data-i18n="footer.contact">My CV &amp; Contact</a>
     </div>
   </footer>
 </body>

@@ -90,13 +90,23 @@ ul { padding: 0; list-style: none; }
   white-space: nowrap;
 }
 .brand:hover { color: var(--cyan); }
-.site-header nav { display: flex; align-items: center; gap: 12px; }
+.site-header nav { display: flex; align-items: center; gap: 12px; margin-left: auto; }
 .site-header nav a {
   display: inline-block; height: 44px; line-height: 44px; padding: 0 10px;
   color: var(--text-2); font-weight: 500; font-size: 15px; white-space: nowrap;
 }
 .site-header nav a:hover { color: var(--cyan); }
 .site-header nav a[aria-current="page"] { color: var(--cyan); font-weight: 600; }
+
+.lang-switch {
+  min-width: 44px; height: 44px; padding: 0 10px;
+  border: 1px solid var(--line-2); border-radius: var(--radius);
+  background: transparent; color: var(--text-2);
+  font: 600 14px/1 var(--font-body); cursor: pointer;
+}
+.lang-switch:hover { border-color: var(--cyan); color: var(--cyan); }
+/* Set by i18n.js while the page is being translated */
+.i18n-pending body { visibility: hidden; }
 
 /* ---------- Typography helpers ---------- */
 .eyebrow {
@@ -444,4 +454,12 @@ main > .container:last-child, main > section:last-child { padding-bottom: 120px;
   .xp-entry h2 { font-size: 28px; }
   .contact-card { padding: 28px 24px; }
   .section-head { margin-bottom: 32px; }
+}
+
+/* Small phones: name and language on the first line, menu on the second */
+@media (max-width: 480px) {
+  :root { --header-h: 104px; }
+  .site-header .bar { flex-wrap: wrap; align-content: center; gap: 0 16px; }
+  .site-header nav { order: 1; width: 100%; margin-left: -8px; }
+  .lang-switch { height: 40px; }
 }
