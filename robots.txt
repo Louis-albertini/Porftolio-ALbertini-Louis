@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+# The CV contains a phone number and a home address: keep it out of search engines.
+Disallow: /cv.pdf
+
+Sitemap: https://louis-albertini.fr/sitemap.xml

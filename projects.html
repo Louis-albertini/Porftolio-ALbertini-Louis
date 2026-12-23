@@ -3,23 +3,40 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Projects — Louis Albertini</title>
+  <title data-i18n="title.projects">Projects — Louis Albertini</title>
+  <meta name="description" content="Stylized 3D projects by Louis Albertini: environments, props and handpainted textures made for games.">
+  <link rel="canonical" href="https://louis-albertini.fr/projects.html">
+  <meta name="theme-color" content="#101014">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Louis Albertini">
+  <meta property="og:title" content="Projects — Louis Albertini">
+  <meta property="og:description" content="Stylized 3D projects by Louis Albertini: environments, props and handpainted textures made for games.">
+  <meta property="og:url" content="https://louis-albertini.fr/projects.html">
+  <meta property="og:image" content="https://louis-albertini.fr/images/share/projects.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script src="i18n.js"></script>
+  <script src="views.js" defer></script>
   <script src="script.js" defer></script>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
+  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
 
   <header class="site-header">
     <div class="container bar">
       <a class="brand" href="index.html">Louis Albertini</a>
-      <nav aria-label="Main">
-        <a href="projects.html" aria-current="page">Projects</a>
-        <a href="experience.html"><span class="long">Professional </span>Experience</a>
-        <a href="contact.html">Contact<span class="long"> and CV</span></a>
+      <nav aria-label="Main" data-i18n-label="nav.label">
+        <a href="projects.html" aria-current="page" data-i18n="nav.projects">Projects</a>
+        <a href="experience.html" data-i18n="nav.experience"><span class="long">Professional </span>Experience</a>
+        <a href="contact.html" data-i18n="nav.contact">Contact<span class="long"> and CV</span></a>
       </nav>
     </div>
   </header>
@@ -28,16 +45,16 @@
     <div class="container">
       <div class="page-head">
         <p class="eyebrow">Portfolio</p>
-        <h1 class="h-display">Projects</h1>
-        <p class="lead">A selection of my personal and school work: environments, props and textures.</p>
+        <h1 class="h-display" data-i18n="projects.title">Projects</h1>
+        <p class="lead" data-i18n="projects.lead">A selection of my personal and school work: environments, props and textures.</p>
       </div>
 
       <div class="toolbar">
-        <div class="chips" role="group" aria-label="Filter projects by category">
-          <button class="chip" type="button" data-filter="all" aria-pressed="true">All</button>
-          <button class="chip" type="button" data-filter="environments" aria-pressed="false">Environments</button>
-          <button class="chip" type="button" data-filter="props" aria-pressed="false">Props</button>
-          <button class="chip" type="button" data-filter="textures" aria-pressed="false">Textures</button>
+        <div class="chips" role="group" aria-label="Filter projects by category" data-i18n-label="projects.filter">
+          <button class="chip" type="button" data-filter="all" aria-pressed="true" data-i18n="filter.all">All</button>
+          <button class="chip" type="button" data-filter="environments" aria-pressed="false" data-i18n="filter.environments">Environments</button>
+          <button class="chip" type="button" data-filter="props" aria-pressed="false" data-i18n="filter.props">Props</button>
+          <button class="chip" type="button" data-filter="textures" aria-pressed="false" data-i18n="filter.textures">Textures</button>
         </div>
         <p class="count" id="count" aria-live="polite">10 projects</p>
       </div>
@@ -59,8 +76,8 @@
 
   <footer class="site-footer">
     <div class="container foot">
-      <p>© 2026 Louis Albertini. The intellectual properties of the games shown belong to their studios.</p>
-      <a class="link" href="contact.html">My CV &amp; Contact</a>
+      <p data-i18n="footer.legal">© 2026 Louis Albertini. The intellectual properties of the games shown belong to their studios.</p>
+      <a class="link" href="contact.html" data-i18n="footer.contact">My CV &amp; Contact</a>
     </div>
   </footer>
 </body>

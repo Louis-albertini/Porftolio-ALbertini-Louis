@@ -5,14 +5,19 @@
   var items = document.querySelectorAll('[data-cat]');
   var count = document.getElementById('count');
 
+  var current = 'all';
+
   function apply(filter) {
+    current = filter;
     var n = 0;
     items.forEach(function (item) {
       var show = filter === 'all' || item.getAttribute('data-cat').split(' ').indexOf(filter) !== -1;
       item.hidden = !show;
       if (show) n++;
     });
-    count.textContent = n + (n === 1 ? ' project' : ' projects');
+    var word = n === 1 ? 'project' : 'projects';
+    if (window.siteI18n) word = window.siteI18n.t(n === 1 ? 'count.one' : 'count.many', word);
+    count.textContent = n + ' ' + word;
   }
 
   chips.forEach(function (chip) {
@@ -23,4 +28,6 @@
       apply(chip.getAttribute('data-filter'));
     });
   });
+
+  document.addEventListener('site:lang', function () { apply(current); });
 })();
